@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>いただき大戦</title>
+<meta name="claude:search" content="いただき大戦は、食卓で最後の一人になるまで戦う対戦カードゲーム。武器や料理のカードを組み合わせて攻め、相手の攻撃は守るか、いただきますと食べてカードを奪う。お金で解決することも、やられた後に化けて出ることもできる。材料がそろうと合体料理になる。食べたものの体になり、手札は牛乳からチーズへと勝手に育ち、腐る。食べ合わせや、こっそり狂うおかしなルールを見破る推理もある。コンピューター相手でも、部屋を作って友だちとも、2人から6人で遊ぶ。白い食卓に、笑える名前のカードが並ぶ。人物の名前は変えられる。ゴッドフィールド風のバトルロイヤルカードゲーム。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600&family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="app">
+ <header><b id="round"></b><span id="night"></span><span class="sp"></span><b id="time"></b><button id="bMenu">メニュー</button></header>
+ <section id="foes" aria-label="相手"></section>
+ <p id="quest"></p>
+ <section id="table"><p id="msg" aria-live="polite"></p><div id="dish"></div></section>
+ <section id="me"></section>
+ <p id="info"></p>
+ <section id="hand" aria-label="手札"></section>
+ <nav id="act"></nav>
+</div>
+<div id="cut" aria-hidden="true"></div>
+<div id="title"></div>
+<div id="ov"></div>
+<script src="data.js"></script><script src="core.js"></script><script src="art.js"></script><script src="net.js"></script><script src="ui.js"></script>
+</body></html>
